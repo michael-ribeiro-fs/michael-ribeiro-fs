@@ -40,7 +40,7 @@
   <a href="mailto:michael.jrna@hotmail.com">
     <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
   </a>
-  <a href="https://michael-ribeiro-fs.github.io/meu-portfolio/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
+  <a href="mailto:michael.bfr9@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </p>
